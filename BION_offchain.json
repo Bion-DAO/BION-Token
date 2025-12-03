@@ -1,0 +1,20 @@
+{
+  "name": "Bion",
+  "image": "https://arweave.net/sQi-ynYwcBIPKDqvO1_FBWyqHTwCKXt7ttOVv9Kq0vw",
+  "symbol": "BION",
+  "description": "Bion is at the epicenter of the fourth industrial revolution which is a combination of Artificial Intelligence (AI), the Internet of Things (IoT), decentralized ledger technology (blockchain), quantum computing, robotics, and more. Artificial intelligence and blockchain technology shall serve as a catalyst for the next paradigm shift of the 21st century. In a world where labor requires manual input and delayed output, the Bion token powers automated actions on behalf of its users for rapid results. Consider Bion to be a conductor of time saving, automated decision making, and payout mediator between human and machine. Bion is a chain-agnostic utility token.",
+  "twitter": "https://twitter.com/BionFoundation",
+  "website": "https://www.aphid.com/bion",
+  "icon": "https://arweave.net/sQi-ynYwcBIPKDqvO1_FBWyqHTwCKXt7ttOVv9Kq0vw",
+  "address": "",
+  "decimals": 9,
+  "extensions":{
+    "coingeckoId": "",
+    "discord": "",
+    "medium": "",
+    "telegram": "",
+    "twitter": "https://twitter.com/BionFoundation",
+    "website": "https://www.aphid.com/bion",
+    "description": "Bion is at the epicenter of the fourth industrial revolution which is a combination of Artificial Intelligence (AI), the Internet of Things (IoT), decentralized ledger technology (blockchain), quantum computing, robotics, and more. Artificial intelligence and blockchain technology shall serve as a catalyst for the next paradigm shift of the 21st century. In a world where labor requires manual input and delayed output, the Bion token powers automated actions on behalf of its users for rapid results. Consider Bion to be a conductor of time saving, automated decision making, and payout mediator between human and machine. Bion is a chain-agnostic utility token."
+  }
+}
